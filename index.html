@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RENATA | Liderando la Transformación Blockchain</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600&family=Ubuntu:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* 1. CORE SETUP - ESTÉTICA CIRCOLO LUXURY */
+        :root {
+            --bg-color: #F9F8F6; /* CIRCOLO BONE - CONSISTENTE */
+            --charcoal: #1A1A1A;
+            --gold: #D4AF37;
+            --soft-gray: #666666;
+            --accent-blue: #1a3c5a; 
+        }
+
+        * { box-sizing: border-box; }
+        p { margin: 0; margin-bottom: 12px; }
+
+        body {
+            background-color: #e2e8f0;
+            display: grid;
+            gap: 40px;
+            grid-template-columns: 1fr;
+            margin: 0;
+            min-height: 100vh;
+            padding: 40px 0;
+            place-items: center;
+        }
+
+        .slide-container {
+            align-items: center;
+            background-color: var(--bg-color);
+            border-radius: 4px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            font-family: 'Ubuntu', sans-serif;
+            height: 720px;
+            justify-content: flex-start;
+            overflow: hidden;
+            padding: 60px 80px;
+            position: relative;
+            width: 1280px;
+        }
+
+        /* DISEÑO DE FONDO PERSISTENTE */
+        .slide-container::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: radial-gradient(circle at 100% 0%, rgba(212, 175, 55, 0.03) 0%, transparent 40%),
+                              radial-gradient(circle at 0% 100%, rgba(26, 60, 90, 0.02) 0%, transparent 30%);
+            z-index: 0;
+        }
+
+        .slide-container > * { position: relative; z-index: 1; }
+
+        /* LOGO CIRCOLO SUTIL (ESQUINA SUPERIOR DERECHA) */
+        .circolo-corner {
+            position: absolute;
+            top: 40px;
+            right: 50px;
+            height: 35px;
+            opacity: 0.25; 
+            z-index: 10;
+        }
+
+        /* 2. TYPOGRAPHY */
+        .slide-container h1, .slide-container h2, .slide-container h3, .slide-container blockquote {
+            color: var(--charcoal);
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 400;
+            margin: 0;
+        }
+
+        .slide-container .slide-title {
+            font-size: 48px;
+            margin-bottom: 40px;
+            text-align: left;
+            width: 100%;
+            letter-spacing: -0.01em;
+            border-bottom: 1px solid rgba(212,175,55,0.2);
+            padding-bottom: 15px;
+        }
+
+        .slide-container p, .slide-container li, .slide-container .subtitle, .slide-container th, .slide-container td {
+            color: var(--soft-gray);
+            font-family: 'Ubuntu', sans-serif;
+            font-weight: 300;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .subtitle {
+            color: var(--gold);
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        .content-area {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .logo-lockup {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 3rem;
+            margin-bottom: 3.5rem;
+        }
+        .logo-renata { 
+            height: 100px; 
+            mix-blend-mode: multiply; /* Elimina fondo blanco del PNG */
+        }
+        .lockup-divider { width: 1px; height: 60px; background-color: rgba(0,0,0,0.1); }
+
+        .two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; width: 100%; }
+        
+        .tiled-box {
+            background-color: #FFFFFF;
+            border: 1px solid rgba(0,0,0,0.03);
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+            border-radius: 4px;
+        }
+
+        .tiled-box h3 { color: var(--accent-blue); font-size: 28px; margin-bottom: 20px; }
+        
+        ul { list-style: none; padding: 0; }
+        li { margin-bottom: 12px; padding-left: 25px; position: relative; }
+        li::before { content: '—'; position: absolute; left: 0; color: var(--gold); }
+
+        .image-wrapper { border-radius: 4px; overflow: hidden; height: 350px; width: 100%; box-shadow: 0 15px 35px rgba(0,0,0,0.1); }
+        .image-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+
+        table { border-collapse: collapse; width: 100%; }
+        th { text-align: left; padding: 20px; background-color: #f1f0ec; font-family: 'Cormorant Garamond', serif; font-size: 20px; color: var(--charcoal); }
+        td { padding: 18px 20px; border-bottom: 1px solid rgba(0,0,0,0.05); }
+
+        .rev-stamp { position: absolute; bottom: 30px; right: 40px; font-size: 10px; color: #bbb; letter-spacing: 0.1em; }
+    </style>
+</head>
+<body>
+
+<!-- SLIDE 1: PORTADA -->
+<div class="slide-container">
+    <img src="https://uploads.onecompiler.io/44apkjp8s/44apkn28k/Circolo%20Logo%20without%20life-09.png" alt="CIRCOLO" class="circolo-corner">
+    <div class="content-area" style="text-align: center;">
+        <div class="logo-lockup">
+            <img src="https://www.ucaldas.edu.co/portal/wp-content/uploads/2018/12/renata-compressor.png" alt="RENATA Logo" class="logo-renata">
+            <div class="lockup-divider"></div>
+            <img src="https://uploads.onecompiler.io/44apkjp8s/44apkn28k/Circolo%20Logo%20without%20life-09.png" alt="CIRCOLO Logo" class="logo-circolo" style="height: 90px; opacity: 0.8;">
+        </div>
+        <span class="subtitle">Educación y Transformación</span>
+        <h1 style="font-size: 68px; margin-bottom: 10px;">Hub de Innovación Blockchain</h1>
+        <h2 style="font-family: 'Ubuntu'; font-weight: 300; font-size: 22px; color: var(--accent-blue); letter-spacing: 0.1em;">Conectando la Academia con los Líderes Globales de la Industria</h2>
+    </div>
+    <div class="rev-stamp">ESTRATEGIA 2026 / CURATED BY CIRCOLO</div>
+</div>
+
+<!-- SLIDE 2: LIDERAZGO EDUCATIVO -->
+<div class="slide-container">
+    <img src="https://uploads.onecompiler.io/44apkjp8s/44apkn28k/Circolo%20Logo%20without%20life-09.png" alt="CIRCOLO" class="circolo-corner">
+    <h2 class="slide-title">Liderando la Educación Blockchain</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <p>RENATA tiene el activo más valioso de Colombia: **la red de universidades**. Proponemos transformar esta red en el semillero de talento Web3 más grande de la región.</p>
+                <div style="margin-top: 30px; font-family: 'Cormorant Garamond'; font-size: 32px; font-style: italic; color: var(--charcoal);">
+                    "De consumidores de tecnología a creadores de soluciones descentralizadas."
+                </div>
+            </div>
+            <div class="tiled-box">
+                <h3>Impacto Académico</h3>
+                <ul>
+                    <li>Programas de certificación con validez de industria.</li>
+                    <li>Cátedras magistrales con expertos globales.</li>
+                    <li>Hackathons inter-universitarios financiados por protocolos.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 3: PUENTE CON LA INDUSTRIA -->
+<div class="slide-container">
+    <img src="https://uploads.onecompiler.io/44apkjp8s/44apkn28k/Circolo%20Logo%20without%20life-09.png" alt="CIRCOLO" class="circolo-corner">
+    <h2 class="slide-title">Conexión con Líderes: El Factor Binance</h2>
+    <div class="content-area">
+        <div class="two-column" style="align-items: center;">
+            <div class="image-wrapper">
+                <img src="https://www.edtechreview.in/wp-content/uploads/binance-academy-bnb-chain-introduce-new-online-education-programme.webp" alt="Alianza Binance Academy e Industria">
+            </div>
+            <div>
+                <p>Ponemos a disposición de la red universitaria a los **titanes de la industria** para mentoría, recursos y adopción técnica.</p>
+                <div class="tiled-box" style="margin-top: 20px;">
+                    <h3>Alianzas de Alto Impacto</h3>
+                    <ul>
+                        <li><strong>Binance Academy:</strong> Contenido educativo de élite para estudiantes.</li>
+                        <li><strong>Grants de Desarrollo:</strong> Financiamiento directo para proyectos de grado Web3.</li>
+                        <li><strong>Pasantías Globales:</strong> Puerta de entrada para el talento colombiano en empresas líderes.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 4: TRANSFORMACIÓN TECNOLÓGICA -->
+<div class="slide-container">
+    <img src="https://uploads.onecompiler.io/44apkjp8s/44apkn28k/Circolo%20Logo%20without%20life-09.png" alt="CIRCOLO" class="circolo-corner">
+    <h2 class="slide-title">Infraestructura Nacional e Internacional</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div class="tiled-box">
+                <h3>Stablecoin Payment Rails</h3>
+                <p>Implementar infraestructura de pagos para la red RENATA (Grants, viáticos, pagos transfronterizos) reduciendo costos y tiempos operativos.</p>
+            </div>
+            <div class="tiled-box">
+                <h3>Tokenización (RWA)</h3>
+                <p>Liderar la tokenización de activos del mundo real en Colombia: desde infraestructura física universitaria hasta propiedad intelectual de investigación.</p>
+            </div>
+        </div>
+        <p style="text-align: center; margin-top: 40px; font-weight: 400; color: var(--accent-blue);">"RENATA se convierte en el estándar técnico de confianza para la nueva economía."</p>
+    </div>
+</div>
+
+<!-- SLIDE 5: INVERSIÓN E INNOVACIÓN -->
+<div class="slide-container">
+    <img src="https://uploads.onecompiler.io/44apkjp8s/44apkn28k/Circolo%20Logo%20without%20life-09.png" alt="CIRCOLO" class="circolo-corner">
+    <h2 class="slide-title">Un Imán para la Inversión Global</h2>
+    <div class="content-area">
+        <div class="two-column" style="align-items: center;">
+            <div>
+                <p>El impacto de RENATA en innovación abre puertas a **nuevas posibilidades de financiamiento e inversión**.</p>
+                <ul>
+                    <li>Inversión de capital de riesgo (VCs) en el Sandbox de RENATA.</li>
+                    <li>Fondos de impacto social atraídos por la transparencia blockchain.</li>
+                    <li>Posicionamiento de Colombia como el HUB tecnológico de la región.</li>
+                </ul>
+            </div>
+            <div style="text-align: center; padding: 40px;">
+                <div style="font-family: 'Cormorant Garamond'; font-size: 100px; color: var(--gold); line-height: 1;">+30%</div>
+                <div class="subtitle" style="color: var(--charcoal);">Potencial de Atracción de Capital</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 6: EL VALOR DE CIRCOLO -->
+<div class="slide-container">
+    <img src="https://uploads.onecompiler.io/44apkjp8s/44apkn28k/Circolo%20Logo%20without%20life-09.png" alt="CIRCOLO" class="circolo-corner">
+    <h2 class="slide-title">La Capa de Inteligencia: Circolo</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <span class="subtitle">Conocimiento y Conexiones</span>
+                <p>Circolo es el catalizador que hace posible esta visión, aportando la experiencia técnica y el network de alto nivel.</p>
+            </div>
+            <div class="tiled-box">
+                <ul>
+                    <li><strong>Conexión C-Level:</strong> Acceso directo a fundadores de protocolos y líderes de industria (Binance, Solana, Circle).</li>
+                    <li><strong>Estrategia de Transformación:</strong> Guía en el diseño de rieles de pago y cumplimiento regulatorio.</li>
+                    <li><strong>Mentoría Ejecutiva:</strong> Capacitación para el liderazgo de RENATA en la era Web3.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 7: ROADMAP -->
+<div class="slide-container">
+    <img src="https://uploads.onecompiler.io/44apkjp8s/44apkn28k/Circolo%20Logo%20without%20life-09.png" alt="CIRCOLO" class="circolo-corner">
+    <h2 class="slide-title">Roadmap 2026: De la Idea al Impacto</h2>
+    <div class="content-area">
+        <table>
+            <thead>
+                <tr>
+                    <th>Fase</th>
+                    <th>Hito Estratégico</th>
+                    <th>Soporte Circolo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>01: Educación</strong></td>
+                    <td>Alianza Binance Academy + Red de Universidades.</td>
+                    <td>Formalización y conexión de partners.</td>
+                </tr>
+                <tr>
+                    <td><strong>02: Infraestructura</strong></td>
+                    <td>Primeros rieles de pago con Stablecoins en RENATA.</td>
+                    <td>Arquitectura financiera y técnica.</td>
+                </tr>
+                <tr>
+                    <td><strong>03: Tokenización</strong></td>
+                    <td>Piloto de RWA (Activos del Mundo Real).</td>
+                    <td>Diseño de modelo de inversión y sandbox.</td>
+                </tr>
+                <tr>
+                    <td><strong>04: Inversión</strong></td>
+                    <td>Apertura de la red a inversión internacional Web3.</td>
+                    <td>Roadshow y conexión con fondos globales.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- SLIDE 8: CONCLUSIÓN -->
+<div class="slide-container">
+    <img src="https://uploads.onecompiler.io/44apkjp8s/44apkn28k/Circolo%20Logo%20without%20life-09.png" alt="CIRCOLO" class="circolo-corner">
+    <div class="content-area" style="text-align: center; justify-content: center;">
+        <blockquote style="font-size: 52px; line-height: 1.2; max-width: 1000px; margin: 0 auto 40px auto;">
+            "RENATA lidera el talento y la infraestructura; Circolo aporta la visión y las conexiones. Juntos, transformamos a Colombia en la capital Web3 de LATAM."
+        </blockquote>
+        <hr style="width: 80px; border: none; height: 1px; background-color: var(--gold); margin: 0 auto 30px auto;">
+        <p style="font-family: 'Cormorant Garamond'; font-size: 20px; text-transform: uppercase; letter-spacing: 0.3em; color: var(--gold);">Curated by Circolo.</p>
+    </div>
+</div>
+
+</body>
+</html>
